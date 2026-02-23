@@ -1,0 +1,13 @@
+.git
+.gitignore
+.github
+node_modules
+.nuxt
+.output
+.env
+.env.local
+.vscode
+.idea
+*.swp
+.DS_Store
+README.md
